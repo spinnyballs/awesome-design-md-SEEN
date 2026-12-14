@@ -1,0 +1,6 @@
+node_modules/
+dist/
+electron/index.html
+*.zip
+.DS_Store
+__pycache__/

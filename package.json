@@ -1,0 +1,17 @@
+{
+  "name": "awesome-design-md-seen",
+  "private": true,
+  "version": "0.2.0",
+  "description": "DESIGN.md mixer: draft a DESIGN.md by mixing reference design systems from awesome-design-md",
+  "scripts": {
+    "serve": "http-server app -p 8000 -c-1",
+    "standalone": "node scripts/build-standalone.mjs",
+    "app:win": "node scripts/build-standalone.mjs && electron-packager electron DESIGN-md-mixer --platform=win32 --arch=x64 --electron-version=45.7.0 --out=dist --overwrite --asar",
+    "app:start": "node scripts/build-standalone.mjs && electron electron"
+  },
+  "devDependencies": {
+    "@electron/packager": "20.3.1",
+    "electron": "45.7.0",
+    "http-server": "14.1.1"
+  }
+}
