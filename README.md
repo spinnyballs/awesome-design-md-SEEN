@@ -41,5 +41,8 @@ python scripts/extract.py /tmp/awesome-design-md/design-md app/data.json
 ```
 The 10 references written only as prose (no token front matter) are skipped. Industry categories are assigned by hand in `CATS` inside `extract.py`; references not listed there show as "Other".
 
+## License
+The code in this repository is MIT licensed, see [LICENSE](LICENSE).
+
 ## Credits
 Reference data is derived from [VoltAgent/awesome-design-md](https://github.com/VoltAgent/awesome-design-md), MIT License, © VoltAgent.
